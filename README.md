@@ -1,1 +1,1 @@
-See notebook and app.py for usage. Configure .env first.
+See notebook
