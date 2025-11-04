@@ -1,0 +1,21 @@
+CedarsAI Tours
+Mission: Make Middle East travel radically easier and safer with AI-native trip planning.
+
+Services:
+- Personalized itinerary planning with live constraints (budget/time/season)
+- On-trip concierge via WhatsApp or in-app chat
+- Visa and flight assistant (alerts, document checklists)
+- Local experiences marketplace curated by guides
+
+Team:
+- Maya Haddad — Founder & CEO: Ex-operations at a regional travel startup; MBA AUB.
+- Karim S. — CTO: Built scalable recommendation systems; MS in AI.
+- Lina D. — Head of Partnerships: Former hotel group BD lead; 300+ supplier network.
+
+Unique Value Proposition:
+Context-aware, agentic trip planning that adapts to changes (delays, weather, closures) and takes actions (re-book, notify, optimize) for you.
+
+Pricing (sample):
+- Starter (free): 1 itinerary draft, basic tips.
+- Traveler ($15/trip): optimized itinerary + concierge chat.
+- Explorer ($49/trip): multi-city optimization + live rebook assist.
